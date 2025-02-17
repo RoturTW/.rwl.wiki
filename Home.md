@@ -1,1 +1,1 @@
-Welcome to the .rwl wiki!
+Welcome to the rwl wiki!
